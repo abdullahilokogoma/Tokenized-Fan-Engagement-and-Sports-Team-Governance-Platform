@@ -1,0 +1,12 @@
+[project]
+name = "tokenized-fan-engagement-and-sports-team-governance-platform"
+description = "A blockchain-based platform for tokenized fan engagement and sports team governance"
+authors = []
+telemetry = false
+cache_dir = "./.cache"
+requirements = []
+boot_contracts = []
+
+[repl]
+costs_version = 3
+parser_version = 2

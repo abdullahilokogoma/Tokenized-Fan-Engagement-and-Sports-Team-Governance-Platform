@@ -1,12 +1,28 @@
 [project]
-name = "tokenized-fan-engagement-and-sports-team-governance-platform"
-description = "A blockchain-based platform for tokenized fan engagement and sports team governance"
+name = 'tokenized-fan-engagement-and-sports-team-governance-platform'
+description = 'A blockchain-based platform for tokenized fan engagement and sports team governance'
 authors = []
 telemetry = false
-cache_dir = "./.cache"
+cache_dir = '.\.cache'
 requirements = []
-boot_contracts = []
+[contracts.fan-token]
+path = 'contracts/fan-token.clar'
+clarity_version = 3
+epoch = '3.2'
 
-[repl]
-costs_version = 3
-parser_version = 2
+[contracts.team-governance]
+path = 'contracts/team-governance.clar'
+clarity_version = 3
+epoch = 'latest'
+[repl.analysis]
+passes = []
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
